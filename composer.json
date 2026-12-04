@@ -3,7 +3,7 @@
   "description": "Change UUIDs of pages and files from the Kirby Panel",
   "license": "MIT",
   "type": "kirby-plugin",
-  "version": "6.0.0",
+  "version": "6.0.1",
   "authors": [
     {
       "name": "Thomas Günther"
@@ -25,5 +25,8 @@
       ".gitattributes",
       ".gitignore"
     ]
+  },
+  "extra": {
+    "installer-name": "change-uuid"
   }
 }

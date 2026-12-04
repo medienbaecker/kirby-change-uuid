@@ -20,7 +20,7 @@ composer require medienbaecker/kirby-change-uuid
 
 ### Manual
 
-Download and extract this repository to `/site/plugins/kirby-change-uuid`.
+Download and extract this repository to `/site/plugins/change-uuid`.
 
 ## Permissions
 
